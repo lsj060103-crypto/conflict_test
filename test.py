@@ -1,1 +1,1 @@
-print("hello from repo2")
+print("conflict resolve!")
